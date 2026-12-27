@@ -1,5 +1,7 @@
 ## 📈 Market Swarm Agents 🚀
 
+🌐 **Website:** [hodlstock.com](https://hodlstock.com) | 💬 **Discord Community:** [Join HodlStock Discord](https://discord.gg/tktWEwJz2n)
+
 Welcome to the **Market Swarm Agents** – an open-source toolkit designed to bring the power of advanced AI agents to your financial market strategies. Imagine having a swarm of virtual analysts, each with their own unique trading style, working tirelessly to decode market signals and identify opportunities in real-time. Well, now you can!
 
 ### 🧠 What Is It?
